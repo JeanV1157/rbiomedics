@@ -4,7 +4,7 @@ import AboutSection from "@/components/abouts/aboutSection";
 import MissionVisionSection from "@/components/abouts/values";
 
 const ABOUT_DATA = {
-  backgroundImage: "/images/about.jpg",
+  backgroundImage: "/images/about.webp",
   tagline: "Pasión por superar expectativas",
   title: "Nosotros",
   paragraphs: [
@@ -13,11 +13,11 @@ const ABOUT_DATA = {
   ],
   logos: [
     {
-      image: "/images/brands/digemid-logo.png",
+      image: "/images/brands/digemid-logo.webp",
       alt: "Digemid",
     },
     {
-      image: "/images/brands/BPA.jpeg",
+      image: "/images/brands/BPA.webp",
       alt: "BPA Logo",
     },
   ],
@@ -33,7 +33,7 @@ export default function Home() {
         paragraphs={ABOUT_DATA.paragraphs}
         logos={ABOUT_DATA.logos}
       />
-      <MissionVisionSection backgroundImage="/images/values.jpg" />
+      <MissionVisionSection backgroundImage="/images/values.webp" />
     </main>
   );
 }

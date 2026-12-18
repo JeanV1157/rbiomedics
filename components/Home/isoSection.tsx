@@ -3,15 +3,15 @@ import Image from "next/image";
 const ISOS = [
   {
     name: "ISO 9001",
-    image: "/images/ISO9001.jpeg",
+    image: "/images/ISO9001.webp",
   },
   {
     name: "ISO 37001",
-    image: "/images/ISO37001.jpeg",
+    image: "/images/ISO37001.webp",
   },
   {
     name: "ISO 14001",
-    image: "/images/ISO14001.jpeg",
+    image: "/images/ISO14001.webp",
   },
 ];
 

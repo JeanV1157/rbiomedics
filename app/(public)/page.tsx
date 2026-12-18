@@ -10,32 +10,32 @@ import IsoSection from "@/components/Home/isoSection";
 const BRANDS = [
   {
     id: 1,
-    image: "/images/brands/contec.jpg",
+    image: "/images/brands/contec.webp",
     name: "CONTEC",
   },
   {
     id: 2,
-    image: "/images/brands/edan.jpg",
+    image: "/images/brands/edan.webp",
     name: "EDAN",
   },
   {
     id: 3,
-    image: "/images/brands/fujifilm.png",
+    image: "/images/brands/fujifilm.webp",
     name: "FujiFilm",
   },
   {
     id: 4,
-    image: "/images/brands/hannaInstruments.png",
+    image: "/images/brands/hannaInstruments.webp",
     name: "Hanna Intruments",
   },
   {
     id: 5,
-    image: "/images/brands/lovibond.jpeg",
+    image: "/images/brands/lovibond.webp",
     name: "Brand 5",
   },
   {
     id: 6,
-    image: "/images/brands/mindray.png",
+    image: "/images/brands/mindray.webp",
     name: "Mindray",
   },
   {
@@ -45,17 +45,17 @@ const BRANDS = [
   },
   {
     id: 8,
-    image: "/images/brands/ohaus.png",
+    image: "/images/brands/ohaus.webp",
     name: "Brand 8",
   },
   {
     id: 9,
-    image: "/images/brands/Philips.png",
+    image: "/images/brands/Philips.webp",
     name: "Philips",
   },
   {
     id: 10,
-    image: "/images/brands/Dlap.jpg",
+    image: "/images/brands/Dlap.webp",
     name: "Dlap",
   },
 ];
@@ -63,52 +63,52 @@ const BRANDS = [
 const news = [
   {
     id: 1,
-    image: "/images/news/novedad1.jpeg",
+    image: "/images/news/novedad1.webp",
   },
   {
     id: 2,
-    image: "/images/news/novedad2.jpeg",
+    image: "/images/news/novedad2.webp",
   },
   {
     id: 3,
-    image: "/images/news/novedad3.jpeg",
+    image: "/images/news/novedad3.webp",
   },
 ];
 
 const CLIENTS = [
   {
     id: 1,
-    image: "/images/clients/essalud1.png",
+    image: "/images/clients/essalud1.webp",
     name: "Essalud",
   },
   {
     id: 2,
-    image: "/images/clients/gorehco.jpeg",
+    image: "/images/clients/gorehco.webp",
     name: "Gobierno Regional Huánuco",
   },
   {
     id: 3,
-    image: "/images/clients/molina.png",
+    image: "/images/clients/molina.webp",
     name: "Universidad Nacional Agraria La Molina",
   },
   {
     id: 4,
-    image: "/images/clients/redsaluddosdemayo.jpeg",
+    image: "/images/clients/redsaluddosdemayo.webp",
     name: "Red de salud Dos de Mayo",
   },
   {
     id: 5,
-    image: "/images/clients/redsaludpachitea.jpeg",
+    image: "/images/clients/redsaludpachitea.webp",
     name: "Red de Salud Pachitea",
   },
   {
     id: 6,
-    image: "/images/clients/unheval.jpeg",
+    image: "/images/clients/unheval.webp",
     name: "UNHEVAL",
   },
   {
     id: 7,
-    image: "/images/clients/uni.png",
+    image: "/images/clients/uni.webp",
     name: "Universidad",
   },
 ];

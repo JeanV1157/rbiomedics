@@ -32,7 +32,7 @@ export default function DashboardSidebar() {
       {/* Mobile top bar */}
       <div className="md:hidden flex items-center justify-between p-4 border-b border-[var(--border)] bg-white">
         <Image
-          src="/images/logo3.png"
+          src="/images/logo3.webp"
           alt="RBIOMEDICS"
           width={140}
           height={50}
@@ -66,7 +66,7 @@ export default function DashboardSidebar() {
         {/* Logo desktop */}
         <div className="hidden md:block border-b border-[var(--border)] px-6 py-6">
           <Image
-            src="/images/logo3.png"
+            src="/images/logo3.webp"
             alt="RBIOMEDICS"
             width={180}
             height={60}

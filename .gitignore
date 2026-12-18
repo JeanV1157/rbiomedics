@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# copias locales de scripts/recompress-images.mjs
+/.image-backups/

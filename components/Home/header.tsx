@@ -18,7 +18,7 @@ export default function Header() {
           {/* Logo */}
           <Link href="/" className="flex-shrink-0">
             <Image
-              src="/images/RBIOMEDICS_header.png"
+              src="/images/RBIOMEDICS_header.webp"
               alt="RBIOMEDICS"
               width={220}
               height={80}

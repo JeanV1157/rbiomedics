@@ -73,6 +73,7 @@ export default function HeroImageUpload({
         <div className="relative w-full h-60">
           <Image
             src={imageToShow}
+            unoptimized={imageToShow.startsWith("blob:")}
             alt="preview"
             fill
             className="object-cover rounded-xl"

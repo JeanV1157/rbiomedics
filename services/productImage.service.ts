@@ -1,8 +1,10 @@
 import { supabase } from "@/lib/supabase";
+import { compressImageFile } from "@/lib/image/compressImage";
 
 const BUCKET = "products";
 
 export async function uploadProductImage(file: File) {
+  const optimized = await compressImageFile(file);
   const now = new Date();
 
   const year = now.getFullYear();
@@ -11,13 +13,13 @@ export async function uploadProductImage(file: File) {
 
   const day = String(now.getDate()).padStart(2, "0");
 
-  const extension = file.name.split(".").pop()?.toLowerCase();
+  const extension = optimized.name.split(".").pop()?.toLowerCase();
 
   const fileName = `${Date.now()}-${crypto.randomUUID()}.${extension}`;
 
   const filePath = `${year}/${month}/${day}/${fileName}`;
 
-  const { error } = await supabase.storage.from(BUCKET).upload(filePath, file);
+  const { error } = await supabase.storage.from(BUCKET).upload(filePath, optimized);
 
   if (error) {
     throw new Error(

@@ -115,6 +115,7 @@ export default function ProductImageUpload({
             >
               <Image
                 src={item.preview}
+                unoptimized={item.preview.startsWith("blob:")}
                 alt={`Imagen ${index + 1}`}
                 width={500}
                 height={500}

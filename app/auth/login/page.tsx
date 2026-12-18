@@ -67,7 +67,7 @@ export default function LoginPage() {
             </Link>
 
             <Image
-              src="/images/logo3.png"
+              src="/images/logo3.webp"
               alt="RBIOMEDICS"
               width={140}
               height={50}
